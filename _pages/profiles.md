@@ -57,6 +57,10 @@ sections:
         image: profiles/jinwon_choi.jpg
         content: profiles/about_jinwon_choi.md
 
+      - name: Seongwoo Ha
+        image: profiles/seongwoo_ha.jpg
+        content: profiles/about_seongwoo_ha.md
+
   - title: External Advisees
     people:
       - name: Jiwon Lee
