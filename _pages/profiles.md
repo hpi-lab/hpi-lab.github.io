@@ -21,11 +21,27 @@ sections:
         # google_scholar: https://scholar.google.com/citations?hl=en&user=JiKV0wUAAAAJ&view_op=list_works&sortby=pubdate
         content: profiles/about_sujin_jang.md
 
-  - title: Graduate Students (See Openings)
-  #   people:
-  #     - name: Jane Doe
-  #       image: profiles/blank_profile.png
-  #       content: profiles/about_graduate_student.md
+  - title: Graduate Students
+    people:
+      - name: Minchan Kim (in-coming) 
+        image: profiles/blank_profile.png
+        content: profiles/about_graduate_student.md  
+
+      - name: Jinwon Choi (in-coming) 
+        image: profiles/blank_profile.png
+        content: profiles/about_ms_student.md
+
+      - name: Seongwoo Ha (in-coming) 
+        image: profiles/blank_profile.png
+        content: profiles/about_ms_student.md
+
+      - name: Joo Hyeong Lee (in-coming) 
+        image: profiles/blank_profile.png
+        content: profiles/about_ms_student.md
+    
+      - name: Yubeen Ha (in-coming) 
+        image: profiles/blank_profile.png
+        content: profiles/about_ms_student.md
 
   - title: Undergraduate Interns
     people:
