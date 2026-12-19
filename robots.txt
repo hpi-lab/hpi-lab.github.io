@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://hpi-lab.github.io/sitemap.xml
+Sitemap: https://hpi-lab.org/sitemap.xml
