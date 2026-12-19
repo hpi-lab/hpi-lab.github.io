@@ -23,23 +23,23 @@ sections:
 
   - title: Graduate Students
     people:
-      - name: Minchan Kim (in-coming) 
+      - name: Minchan Kim (in-coming)
         image: profiles/blank_profile.png
-        content: profiles/about_graduate_student.md  
+        content: profiles/about_graduate_student.md
 
-      - name: Jinwon Choi (in-coming) 
+      - name: Jinwon Choi (in-coming)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
-      - name: Seongwoo Ha (in-coming) 
+      - name: Seongwoo Ha (in-coming)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
-      - name: Joo Hyeong Lee (in-coming) 
+      - name: Joo Hyeong Lee (in-coming)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
-    
-      - name: Yubeen Ha (in-coming) 
+
+      - name: Yubeen Ha (in-coming)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
