@@ -7,7 +7,7 @@ nav_order: 7
 ---
 
 The HPI Lab is looking for highly motivated **graduate students (M.S., Ph.D., and Integrated)** and **undergraduate interns** to work on Physical AI.
-We welcome students with backgrounds not only in **Computer Vision** and **Machine Learning**, but also in **Robotics, Controls, and related engineering fields**.
+We welcome students with backgrounds not only in **Computer Vision, Machine Learning, Robotics, Controls, and related engineering fields**.
 You will work hands-on with our [robots](/people/#robots) (more robots are joining the lab soon).
 
 **Note**: Undergraduate internships are open only to students in South Korea.

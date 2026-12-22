@@ -19,7 +19,7 @@ social: false # includes social icons at the bottom of the page
 
 announcements:
   enabled: true # includes a list of news items
-  limit: 10 # show only the 10 most recent news items
+  limit: 12 # show only the 12 most recent news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
 ---
 
@@ -47,5 +47,7 @@ We apply this physical intelligence to robot manipulation, navigation, and human
 <div style="background-color: #f0f8ff; padding: 1em; border-left: 5px solid #007acc; margin: 2em 0;">
   <h3 style="margin-top: 0;">Open Positions</h3>
   <p style="margin-bottom: 0;">We are looking for highly motivated <strong>Graduate Students (M.S., Ph.D., Integrated)</strong> and <strong>Undergraduate Interns</strong> to pioneer the next generation of Physical AI.
-  We welcome students with backgrounds in <strong>Computer Vision</strong> and <strong>Machine Learning</strong>, <strong>Robotics</strong>, <strong>Controls</strong>, and <strong>related engineering fields</strong>. <a href="/openings/">Apply now!</a></p>
+  We welcome students with backgrounds in <strong>Machine Learning</strong>, <strong>Computer Vision</strong>, <strong>Robotics</strong>, <strong>Controls</strong>, and <strong>related engineering fields</strong>.
+  You will work hands-on with our <a href="/people/#robots">robots</a> (more robots are joining the lab soon).
+  <a href="/openings/">Apply now!</a></p>
 </div>
