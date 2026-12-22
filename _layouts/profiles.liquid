@@ -36,6 +36,83 @@ layout: page
     {% if page.sections %}
       <hr>
       {% for section in page.sections %}
+        {% if section.layout == 'robots' %}
+          <h2 class="people-section-title" id="robots">{{ section.title }}</h2>
+          <div class="people-grid robot-grid">
+            {% for robot in section.robots %}
+              {% capture robot_label %}{{ robot.name }}{% if robot.count and robot.count > 1 %} ({{ robot.count }}EA){% endif %}{% endcapture %}
+              <div class="people-card">
+                {% if robot.image %}
+                  {% assign robot_image_url = robot.image | prepend: 'assets/img/' | relative_url %}
+                  <button
+                    type="button"
+                    class="popup-trigger"
+                    data-popup-name="{{ robot_label | escape }}"
+                    data-popup-image="{{ robot_image_url }}"
+                    aria-label="Enlarge photo of {{ robot.name | escape }}"
+                  >
+                    <img src="{{ robot_image_url }}" alt="{{ robot.name }}" class="img-fluid rounded">
+                  </button>
+                {% endif %}
+                <div class="person-info">
+                  {% if robot.category %}
+                    <div class="role">{{ robot.category }}</div>
+                  {% endif %}
+                  <div class="name">{{ robot_label }}</div>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+          {% if section.computing %}
+            <h3 class="people-list-group">Computing Resources</h3>
+            <ul class="people-list">
+              {% for item in section.computing %}
+                <li>
+                  <span>
+                    {%- if item.count and item.count > 1 %}{{ item.count }}EA {% endif -%}
+                    {{- item.name -}}
+                  </span>
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+          {% continue %}
+        {% endif %}
+        {% if section.layout == 'list' %}
+          <h2 class="people-section-title">{{ section.title }}</h2>
+          {% for group in section.groups %}
+            <h3 class="people-list-group">{{ group.title }}</h3>
+            <ul class="people-list">
+              {% for person in group.people %}
+                <li>
+                  {% if person.image %}
+                    {% assign person_image_url = person.image | prepend: 'assets/img/' | relative_url %}
+                    <button
+                      type="button"
+                      class="people-list-person popup-trigger"
+                      data-popup-name="{{ person.name | escape }}"
+                      data-popup-image="{{ person_image_url }}"
+                      {% if person.url %}
+                        data-popup-url="{{ person.url }}"
+                      {% endif %}
+                    >
+                      <img src="{{ person_image_url }}" alt="" class="avatar">
+                      <span class="name">{{ person.name }}</span>
+                    </button>
+                  {% elsif person.url %}
+                    <a href="{{ person.url }}" target="_blank" rel="noopener" class="name">{{ person.name }}</a>
+                  {% else %}
+                    <span class="name">{{ person.name }}</span>
+                  {% endif %}
+                  {% if person.period -%}
+                    <span class="period">{{ person.period }}</span>
+                  {%- endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          {% endfor %}
+          {% continue %}
+        {% endif %}
         <h2 class="people-section-title">{{ section.title }}</h2>
         <div
           class="people-grid {% if section.title == 'Professor' %}professor-section{% endif %}"
@@ -84,6 +161,8 @@ layout: page
           {% endfor %}
         </div>
       {% endfor %}
+
+      {% include image_popup.liquid %}
     {% endif %}
   </article>
 </div>

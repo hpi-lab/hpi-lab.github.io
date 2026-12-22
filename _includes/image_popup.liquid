@@ -1,0 +1,38 @@
+<!--
+  Shared popup with a larger photo and a name.
+  Any element with data-popup-image opens it on click; it also reads
+  data-popup-name and, if present, data-popup-url (shown as a "Website" link).
+  Used by the Alumni list (Team page) and the Robots page.
+-->
+<dialog id="image-popup" class="image-popup" aria-label="Photo">
+  <button type="button" class="close" aria-label="Close">&times;</button>
+  <img src="" alt="">
+  <div class="name"></div>
+  <a class="url" href="" target="_blank" rel="noopener" hidden><i class="ti ti-home"></i> Website</a>
+</dialog>
+<script>
+  (function () {
+    var popup = document.getElementById('image-popup');
+    if (!popup || typeof popup.showModal !== 'function') return;
+    var img = popup.querySelector('img');
+    var name = popup.querySelector('.name');
+    var link = popup.querySelector('.url');
+    document.querySelectorAll('[data-popup-image]').forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        img.src = trigger.dataset.popupImage;
+        img.alt = trigger.dataset.popupName || '';
+        name.textContent = trigger.dataset.popupName || '';
+        link.hidden = !trigger.dataset.popupUrl;
+        link.href = trigger.dataset.popupUrl || '';
+        popup.showModal();
+      });
+    });
+    // Close with the x button or by clicking outside the popup
+    popup.querySelector('.close').addEventListener('click', function () {
+      popup.close();
+    });
+    popup.addEventListener('click', function (event) {
+      if (event.target === popup) popup.close();
+    });
+  })();
+</script>

@@ -23,23 +23,23 @@ sections:
 
   - title: Graduate Students
     people:
-      - name: Minchan Kim (in-coming)
+      - name: Minchan Kim (starting Mar. 2027)
         image: profiles/blank_profile.png
         content: profiles/about_graduate_student.md
 
-      - name: Jinwon Choi (in-coming)
+      - name: Jinwon Choi (starting Mar. 2027)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
-      - name: Seongwoo Ha (in-coming)
+      - name: Seongwoo Ha (starting Mar. 2027)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
-      - name: Joo Hyeong Lee (in-coming)
+      - name: Joo Hyeong Lee (starting Mar. 2027)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
-      - name: Yubeen Ha (in-coming)
+      - name: Yubeen Ha (starting Mar. 2027)
         image: profiles/blank_profile.png
         content: profiles/about_ms_student.md
 
@@ -57,10 +57,6 @@ sections:
         image: profiles/duyeon_won.png
         content: profiles/about_duyeon_won.md
 
-      - name: Su Lee
-        image: profiles/su_lee.jpg
-        content: profiles/about_su_lee.md
-
       - name: Sangho Jung
         image: profiles/sangho_jung.png
         content: profiles/about_sangho_jung.md
@@ -77,15 +73,38 @@ sections:
         image: profiles/seongwoo_ha.jpg
         content: profiles/about_seongwoo_ha.md
 
-  - title: External Advisees
-    people:
-      - name: Jiwon Lee
-        image: profiles/jiwon_lee.jpg
-        content: profiles/about_jiwon_lee.md
+  # Robots: photo (click to enlarge), category, and model. Put photos in assets/img/robots/.
+  # count: shows "(2EA)" after the model when more than 1.
+  # Optional computing: list (name, count) adds a "Computing Resources" list below the robots.
+  - title: Robots
+    layout: robots
+    robots:
+      - category: 6-DoF Manipulator
+        name: AgileX PiPER Dual-arm
+        image: robots/piper_dual.jpg
 
-      - name: Jinhyuk Choi
-        image: profiles/jinhyuk_choi.jpg
-        content: profiles/about_jinhyuk_choi.md
+      - category: 6-DoF Manipulator
+        name: Doosan M0609
+        image: robots/m0609.jpg
+
+  # - title: External Advisees
+  #   people:
+  #     - name: Jiwon Lee
+  #       image: profiles/jiwon_lee.jpg
+  #       content: profiles/about_jiwon_lee.md
+
+  #     - name: Jinhyuk Choi
+  #       image: profiles/jinhyuk_choi.jpg
+  #       content: profiles/about_jinhyuk_choi.md
+
+  - title: Alumni
+    layout: list # show as a simple list instead of cards
+    groups:
+      - title: Undergraduate Interns
+        people:
+          - name: Su Lee (Dept. of Robotics)
+            image: profiles/su_lee.jpg
+            period: May 2026 – Dec 2026
 ---
 
 <style>
